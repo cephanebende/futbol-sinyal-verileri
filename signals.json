@@ -43,5 +43,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-19T19:05:57.248486+00:00"
+  },
+  {
+    "id": "l5ergph4jkg9r8k:⚽ NORMAL SİNYAL",
+    "match_id": "l5ergph4jkg9r8k",
+    "home": "FC Basel 1893",
+    "away": "FC Zurich",
+    "competition": "Switzerland Super League",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 3,
+    "score": "0-0",
+    "activity": 85,
+    "data_count": 4,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-19T19:36:12.144313+00:00"
   }
 ]
