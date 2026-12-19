@@ -118,5 +118,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-19T23:02:59.144820+00:00"
+  },
+  {
+    "id": "ednm9wh5kpk1ryo:⚽ NORMAL SİNYAL",
+    "match_id": "ednm9wh5kpk1ryo",
+    "home": "Jennings Grenades",
+    "away": "All Saints Utd FC",
+    "competition": "Antigua Barbuda Premier Division",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 22,
+    "score": "0-0",
+    "activity": 73,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-19T23:26:39.291885+00:00"
   }
 ]
