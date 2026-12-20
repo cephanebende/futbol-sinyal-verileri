@@ -823,5 +823,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-20T19:53:22.134700+00:00"
+  },
+  {
+    "id": "ednm9wh59lg4ryo:🔥 EXTRA SİNYAL",
+    "match_id": "ednm9wh59lg4ryo",
+    "home": "Nouakchott Academie",
+    "away": "ASC Gendrim",
+    "competition": "Mauritania Ligue 1",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 36,
+    "score": "0-0",
+    "activity": 90,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-20T20:25:29.037382+00:00"
   }
 ]
