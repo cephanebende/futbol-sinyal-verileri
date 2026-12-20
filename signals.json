@@ -553,5 +553,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-20T11:14:22.629644+00:00"
+  },
+  {
+    "id": "318q66hxev9oqo9:🔥 EXTRA SİNYAL",
+    "match_id": "318q66hxev9oqo9",
+    "home": "Buriram United",
+    "away": "Lamphun Warriors",
+    "competition": "Thai League 1",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 14,
+    "score": "0-0",
+    "activity": 89,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-20T11:14:22.629644+00:00"
   }
 ]
