@@ -883,5 +883,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-20T21:16:52.050238+00:00"
+  },
+  {
+    "id": "zp5rzgh37ge6q82:⚽ NORMAL SİNYAL",
+    "match_id": "zp5rzgh37ge6q82",
+    "home": "Waterhouse FC",
+    "away": "Portmore United",
+    "competition": "Jamaica Premier League",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 10,
+    "score": "0-0",
+    "activity": 80,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-20T23:11:33.344180+00:00"
   }
 ]
