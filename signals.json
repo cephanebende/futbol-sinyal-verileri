@@ -763,5 +763,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-20T18:39:31.293698+00:00"
+  },
+  {
+    "id": "dj2ryohl0d77q1z:⚽ NORMAL SİNYAL",
+    "match_id": "dj2ryohl0d77q1z",
+    "home": "Schalke 04",
+    "away": "Borussia Monchengladbach",
+    "competition": "Bundesliga",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 8,
+    "score": "0-0",
+    "activity": 80,
+    "data_count": 4,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-20T18:39:31.293698+00:00"
   }
 ]
