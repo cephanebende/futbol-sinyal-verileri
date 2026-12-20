@@ -868,5 +868,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-20T20:25:29.037382+00:00"
+  },
+  {
+    "id": "x7lm7phxk2k2m2w:⚽ NORMAL SİNYAL",
+    "match_id": "x7lm7phxk2k2m2w",
+    "home": "Pigotts Bullets FC",
+    "away": "Greenbay Hoppers FC",
+    "competition": "Antigua Barbuda Premier Division",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 15,
+    "score": "0-0",
+    "activity": 81,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-20T21:16:52.050238+00:00"
   }
 ]
