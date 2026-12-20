@@ -748,5 +748,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-20T17:59:28.810354+00:00"
+  },
+  {
+    "id": "pxwrxlhyw6w7ryk:⚽ NORMAL SİNYAL",
+    "match_id": "pxwrxlhyw6w7ryk",
+    "home": "Koninklijke Lierse Sportkring",
+    "away": "Jong Genk",
+    "competition": "Belgian Challenger Pro League",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 19,
+    "score": "0-0",
+    "activity": 71,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-20T18:39:31.293698+00:00"
   }
 ]
