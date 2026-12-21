@@ -973,5 +973,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-21T09:37:30.169726+00:00"
+  },
+  {
+    "id": "3glrw7h41gn5qdy:🔥 EXTRA SİNYAL",
+    "match_id": "3glrw7h41gn5qdy",
+    "home": "Pasuruan United",
+    "away": "Perseden Denpasar",
+    "competition": "Indo D4",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 14,
+    "score": "0-0",
+    "activity": 94,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-21T09:37:30.169726+00:00"
   }
 ]
