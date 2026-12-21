@@ -1093,5 +1093,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-21T14:27:13.844127+00:00"
+  },
+  {
+    "id": "zp5rzghgkewvq82:🔥 EXTRA SİNYAL",
+    "match_id": "zp5rzghgkewvq82",
+    "home": "Al Riyadh",
+    "away": "Al Hilal",
+    "competition": "Saudi Professional League",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 26,
+    "score": "0-0",
+    "activity": 88,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-21T15:13:42.122084+00:00"
   }
 ]
