@@ -1108,5 +1108,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-21T15:13:42.122084+00:00"
+  },
+  {
+    "id": "pxwrxlhl12ykryk:🔥 EXTRA SİNYAL",
+    "match_id": "pxwrxlhl12ykryk",
+    "home": "Fanja SC",
+    "away": "Sur SC",
+    "competition": "Oman Professional League",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 4,
+    "score": "0-0",
+    "activity": 92,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-21T15:13:42.122084+00:00"
   }
 ]
