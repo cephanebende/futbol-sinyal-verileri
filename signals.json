@@ -1123,5 +1123,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-21T15:13:42.122084+00:00"
+  },
+  {
+    "id": "l7oqdehj666lr51:⚽ NORMAL SİNYAL",
+    "match_id": "l7oqdehj666lr51",
+    "home": "Al-Ittifaq",
+    "away": "Al Khaldiya",
+    "competition": "Bahrain King's Cup",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 29,
+    "score": "0-0",
+    "activity": 73,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-21T16:32:14.920125+00:00"
   }
 ]
