@@ -988,5 +988,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-21T09:37:30.169726+00:00"
+  },
+  {
+    "id": "1l4rjnhn1p91m7v:🔥 EXTRA SİNYAL",
+    "match_id": "1l4rjnhn1p91m7v",
+    "home": "NC Magra U20",
+    "away": "Olympique Msila U20",
+    "competition": "ALG U20",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 15,
+    "score": "0-0",
+    "activity": 87,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-21T10:27:10.507785+00:00"
   }
 ]
