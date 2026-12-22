@@ -1483,5 +1483,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-22T17:17:27.880837+00:00"
+  },
+  {
+    "id": "3glrw7hn2y64qdy:⚽ NORMAL SİNYAL",
+    "match_id": "3glrw7hn2y64qdy",
+    "home": "Sporting Braga",
+    "away": "Viseu",
+    "competition": "Portuguese Primeria Liga",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 40,
+    "score": "0-0",
+    "activity": 71,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-22T19:24:41.623983+00:00"
   }
 ]
