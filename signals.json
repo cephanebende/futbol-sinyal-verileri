@@ -1498,5 +1498,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-22T19:24:41.623983+00:00"
+  },
+  {
+    "id": "3glrw7hnvvw3qdy:🔥 EXTRA SİNYAL",
+    "match_id": "3glrw7hnvvw3qdy",
+    "home": "Charlton Athletic U21",
+    "away": "Stoke City U21",
+    "competition": "English U21 League Cup",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 23,
+    "score": "0-0",
+    "activity": 86,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-22T19:24:41.623983+00:00"
   }
 ]
