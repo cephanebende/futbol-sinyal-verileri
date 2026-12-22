@@ -1378,5 +1378,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-22T13:28:03.725612+00:00"
+  },
+  {
+    "id": "23xmvkh6e46lqg8:🔥 EXTRA SİNYAL",
+    "match_id": "23xmvkh6e46lqg8",
+    "home": "Esperance Sportive de Tunis",
+    "away": "Esperance Sportive Zarzis",
+    "competition": "Tunisian Professional League 1",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 7,
+    "score": "0-0",
+    "activity": 100,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-22T13:28:03.725612+00:00"
   }
 ]
