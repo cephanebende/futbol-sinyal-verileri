@@ -1513,5 +1513,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-22T19:24:41.623983+00:00"
+  },
+  {
+    "id": "vjxm8ghkgp07r6o:⚽ NORMAL SİNYAL",
+    "match_id": "vjxm8ghkgp07r6o",
+    "home": "Notts County",
+    "away": "Blackpool",
+    "competition": "English Football League Trophy",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 23,
+    "score": "0-0",
+    "activity": 76,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-22T19:24:41.623983+00:00"
   }
 ]
