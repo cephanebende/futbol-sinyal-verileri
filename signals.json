@@ -1468,5 +1468,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-22T14:18:41.230904+00:00"
+  },
+  {
+    "id": "pxwrxlhl1o0zryk:🔥 EXTRA SİNYAL",
+    "match_id": "pxwrxlhl1o0zryk",
+    "home": "Serrekunda Utd",
+    "away": "Wallidan FC",
+    "competition": "Gambia League Second Division",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 13,
+    "score": "0-0",
+    "activity": 92,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-22T17:17:27.880837+00:00"
   }
 ]
