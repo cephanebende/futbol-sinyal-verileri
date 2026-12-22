@@ -1453,5 +1453,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-22T14:18:41.230904+00:00"
+  },
+  {
+    "id": "965mkyh848ezr1g:⚽ NORMAL SİNYAL",
+    "match_id": "965mkyh848ezr1g",
+    "home": "Union Ksour Essef",
+    "away": "E.Gawafel.S.Gafsa",
+    "competition": "Tunisian Professional League 2",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 28,
+    "score": "0-0",
+    "activity": 75,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-22T14:18:41.230904+00:00"
   }
 ]
