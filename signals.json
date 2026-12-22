@@ -1348,5 +1348,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-22T13:28:03.725612+00:00"
+  },
+  {
+    "id": "1l4rjnh9w7zpm7v:🔥 EXTRA SİNYAL",
+    "match_id": "1l4rjnh9w7zpm7v",
+    "home": "Hull City U21",
+    "away": "Huddersfield Town U21",
+    "competition": "English U21 Professional Development League 2",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 7,
+    "score": "0-0",
+    "activity": 87,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-22T13:28:03.725612+00:00"
   }
 ]
