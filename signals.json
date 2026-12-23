@@ -2383,5 +2383,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-23T18:38:13.020735+00:00"
+  },
+  {
+    "id": "l5ergphk3xv2r8k:⚽ NORMAL SİNYAL",
+    "match_id": "l5ergphk3xv2r8k",
+    "home": "Pikine",
+    "away": "AS Dakar Sacre Coeur",
+    "competition": "Senegal Premier League Cup",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 30,
+    "score": "0-0",
+    "activity": 72,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-23T18:38:13.020735+00:00"
   }
 ]
