@@ -2188,5 +2188,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-23T15:10:50.419951+00:00"
+  },
+  {
+    "id": "1l4rjnh9wo01m7v:🔥 EXTRA SİNYAL",
+    "match_id": "1l4rjnh9wo01m7v",
+    "home": "Al Masry",
+    "away": "El Gounah",
+    "competition": "Egyptian Premier League",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 11,
+    "score": "0-0",
+    "activity": 98,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-23T15:53:35.647603+00:00"
   }
 ]
