@@ -2143,5 +2143,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-23T14:20:52.968196+00:00"
+  },
+  {
+    "id": "zp5rzgh379v5q82:🔥 EXTRA SİNYAL",
+    "match_id": "zp5rzgh379v5q82",
+    "home": "Al-Hilal Omdurman",
+    "away": "Gicumbi FC",
+    "competition": "Rwandan National League",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 30,
+    "score": "0-0",
+    "activity": 96,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-23T14:20:52.968196+00:00"
   }
 ]
