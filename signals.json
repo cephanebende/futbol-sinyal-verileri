@@ -2293,5 +2293,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-23T16:33:15.031818+00:00"
+  },
+  {
+    "id": "k82rekh299kprep:⚽ NORMAL SİNYAL",
+    "match_id": "k82rekh299kprep",
+    "home": "Al-Hussein SC (Irbid)",
+    "away": "Shabab Al Ordon",
+    "competition": "Jordan Premier League",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 34,
+    "score": "0-0",
+    "activity": 80,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-23T17:21:06.792871+00:00"
   }
 ]
