@@ -1573,5 +1573,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-22T23:55:17.911584+00:00"
+  },
+  {
+    "id": "4wyrn4hyenw5q86:🔥 EXTRA SİNYAL",
+    "match_id": "4wyrn4hyenw5q86",
+    "home": "Alajuelense Women",
+    "away": "Sporting FC Women",
+    "competition": "CostaRica Women's Primera Division",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 32,
+    "score": "0-0",
+    "activity": 88,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-23T02:20:27.033881+00:00"
   }
 ]
