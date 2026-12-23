@@ -1828,5 +1828,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-23T11:46:29.107410+00:00"
+  },
+  {
+    "id": "3glrw7h4won0qdy:🔥 EXTRA SİNYAL",
+    "match_id": "3glrw7h4won0qdy",
+    "home": "Fenerbahce U19",
+    "away": "Goztepe U19",
+    "competition": "Turkish U19 A2 League",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 10,
+    "score": "0-0",
+    "activity": 89,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-23T11:46:29.107410+00:00"
   }
 ]
