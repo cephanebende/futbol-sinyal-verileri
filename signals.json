@@ -1888,5 +1888,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-23T11:46:29.107410+00:00"
+  },
+  {
+    "id": "8yomo4hykol2q0j:🔥 EXTRA SİNYAL",
+    "match_id": "8yomo4hykol2q0j",
+    "home": "Peshmerga Sulaymaniya SC",
+    "away": "Al Hashd Al Shaabi SC",
+    "competition": "Iraq Premier Division",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 8,
+    "score": "0-0",
+    "activity": 90,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-23T11:46:29.107410+00:00"
   }
 ]
