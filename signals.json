@@ -1633,5 +1633,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-23T05:26:00.677837+00:00"
+  },
+  {
+    "id": "4wyrn4hyepd7q86:⚽ NORMAL SİNYAL",
+    "match_id": "4wyrn4hyepd7q86",
+    "home": "Tay Ninh U19",
+    "away": "Sanna Khanh Hoa U19",
+    "competition": "Vietnam U19 Championship",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 8,
+    "score": "0-0",
+    "activity": 70,
+    "data_count": 4,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-23T08:56:43.451753+00:00"
   }
 ]
