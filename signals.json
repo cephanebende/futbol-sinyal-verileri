@@ -2743,5 +2743,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-24T14:32:55.681033+00:00"
+  },
+  {
+    "id": "pxwrxlhl1n4kryk:⚽ NORMAL SİNYAL",
+    "match_id": "pxwrxlhl1n4kryk",
+    "home": "Baniyas SC U23",
+    "away": "Al Ittihad Kalba U23",
+    "competition": "UAE U23",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 7,
+    "score": "0-0",
+    "activity": 71,
+    "data_count": 4,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-24T14:32:55.681033+00:00"
   }
 ]
