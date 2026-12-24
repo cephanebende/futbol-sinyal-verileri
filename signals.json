@@ -2518,5 +2518,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-24T12:08:38.643142+00:00"
+  },
+  {
+    "id": "4jwq2ghgky99m0v:⚽ NORMAL SİNYAL",
+    "match_id": "4jwq2ghgky99m0v",
+    "home": "Al Zawraa U21",
+    "away": "Al Naft SC U21",
+    "competition": "IRQ U21",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 32,
+    "score": "0-0",
+    "activity": 83,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-24T12:08:38.643142+00:00"
   }
 ]
