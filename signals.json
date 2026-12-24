@@ -2968,5 +2968,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-24T18:37:35.583128+00:00"
+  },
+  {
+    "id": "23xmvkhyo5gwqg8:⚽ NORMAL SİNYAL",
+    "match_id": "23xmvkhyo5gwqg8",
+    "home": "Hakoach Macabi Ramat Gan U19",
+    "away": "Hapoel Herzliya U19",
+    "competition": "Israel Youth League",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 5,
+    "score": "0-0",
+    "activity": 70,
+    "data_count": 4,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-24T18:37:35.583128+00:00"
   }
 ]
