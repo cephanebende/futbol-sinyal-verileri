@@ -2713,5 +2713,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-24T14:32:55.681033+00:00"
+  },
+  {
+    "id": "l5ergphk3d1yr8k:🔥 EXTRA SİNYAL",
+    "match_id": "l5ergphk3d1yr8k",
+    "home": "Al Wasl SC U23",
+    "away": "Ajman SCC U23",
+    "competition": "UAE U23",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 8,
+    "score": "0-0",
+    "activity": 88,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-24T14:32:55.681033+00:00"
   }
 ]
