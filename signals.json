@@ -2773,5 +2773,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-24T15:20:11.581830+00:00"
+  },
+  {
+    "id": "ednm9wh59l5vryo:🔥 EXTRA SİNYAL",
+    "match_id": "ednm9wh59l5vryo",
+    "home": "Khaitan",
+    "away": "Al-Ttadamon(KUW)",
+    "competition": "Kuwaiti Emir Cup",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 8,
+    "score": "0-0",
+    "activity": 89,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-24T15:20:11.581830+00:00"
   }
 ]
