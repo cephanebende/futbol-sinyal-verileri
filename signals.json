@@ -2623,5 +2623,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-24T14:32:55.681033+00:00"
+  },
+  {
+    "id": "vjxm8ghedn8zr6o:🔥 EXTRA SİNYAL",
+    "match_id": "vjxm8ghedn8zr6o",
+    "home": "El Entag Al Harby",
+    "away": "FC Masar",
+    "competition": "Egyptian Division 2",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 24,
+    "score": "0-0",
+    "activity": 88,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-24T14:32:55.681033+00:00"
   }
 ]
