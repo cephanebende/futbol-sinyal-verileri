@@ -2503,5 +2503,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-24T10:54:36.689949+00:00"
+  },
+  {
+    "id": "zp5rzgh37vw0q82:⚽ NORMAL SİNYAL",
+    "match_id": "zp5rzgh37vw0q82",
+    "home": "Al Quwa Al Jawiya U21",
+    "away": "Amanat Baghdad U21",
+    "competition": "IRQ U21",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 25,
+    "score": "0-0",
+    "activity": 75,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-24T12:08:38.643142+00:00"
   }
 ]
