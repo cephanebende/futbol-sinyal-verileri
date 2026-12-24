@@ -2428,5 +2428,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-24T09:19:59.834035+00:00"
+  },
+  {
+    "id": "2y8m4zhvjo4lql0:🔥 EXTRA SİNYAL",
+    "match_id": "2y8m4zhvjo4lql0",
+    "home": "Rasi Salai United U21",
+    "away": "Suphanburi FC U21",
+    "competition": "THA U21",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 2,
+    "score": "0-0",
+    "activity": 88,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-24T09:19:59.834035+00:00"
   }
 ]
