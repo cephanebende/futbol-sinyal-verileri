@@ -2608,5 +2608,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-24T14:32:55.681033+00:00"
+  },
+  {
+    "id": "8yomo4h1lwv3q0j:🔥 EXTRA SİNYAL",
+    "match_id": "8yomo4h1lwv3q0j",
+    "home": "Haras El Hodood",
+    "away": "Maleyat Kafr El Zayat",
+    "competition": "Egyptian Division 2",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 23,
+    "score": "0-0",
+    "activity": 93,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-24T14:32:55.681033+00:00"
   }
 ]
