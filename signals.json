@@ -2923,5 +2923,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-24T16:47:40.245144+00:00"
+  },
+  {
+    "id": "965mkyh8498nr1g:🔥 EXTRA SİNYAL",
+    "match_id": "965mkyh8498nr1g",
+    "home": "Al Kuwait SC",
+    "away": "Al Fahaheel SC",
+    "competition": "Kuwaiti Emir Cup",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 3,
+    "score": "0-0",
+    "activity": 98,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-24T17:26:03.256439+00:00"
   }
 ]
