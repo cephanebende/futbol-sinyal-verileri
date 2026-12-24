@@ -2443,5 +2443,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-24T09:19:59.834035+00:00"
+  },
+  {
+    "id": "23xmvkh67nkjqg8:⚽ NORMAL SİNYAL",
+    "match_id": "23xmvkh67nkjqg8",
+    "home": "Karvan Evlakh",
+    "away": "Sabail FC",
+    "competition": "Azerbaijan First Division",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 7,
+    "score": "0-0",
+    "activity": 73,
+    "data_count": 4,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-24T10:54:36.689949+00:00"
   }
 ]
