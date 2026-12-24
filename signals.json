@@ -2458,5 +2458,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-24T10:54:36.689949+00:00"
+  },
+  {
+    "id": "1l4rjnh9vwx7m7v:🔥 EXTRA SİNYAL",
+    "match_id": "1l4rjnh9vwx7m7v",
+    "home": "Baku Sporting FK",
+    "away": "Cebrayil",
+    "competition": "Azerbaijan First Division",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 8,
+    "score": "0-0",
+    "activity": 87,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-24T10:54:36.689949+00:00"
   }
 ]
