@@ -2758,5 +2758,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-24T14:32:55.681033+00:00"
+  },
+  {
+    "id": "l5ergphk35wkr8k:🔥 EXTRA SİNYAL",
+    "match_id": "l5ergphk35wkr8k",
+    "home": "Goztepe",
+    "away": "Corum Belediyespor",
+    "competition": "Turkish Cup",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 31,
+    "score": "0-0",
+    "activity": 88,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-24T15:20:11.581830+00:00"
   }
 ]
