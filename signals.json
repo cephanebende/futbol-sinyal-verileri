@@ -3118,5 +3118,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-25T09:53:51.918227+00:00"
+  },
+  {
+    "id": "1l4rjnh9vypdm7v:🔥 EXTRA SİNYAL",
+    "match_id": "1l4rjnh9vypdm7v",
+    "home": "Maccabi Nujeidat Ahmed",
+    "away": "Hapoel Ironi Karmiel",
+    "competition": "Israel B League",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 43,
+    "score": "0-0",
+    "activity": 85,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-25T11:43:10.916814+00:00"
   }
 ]
