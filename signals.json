@@ -3178,5 +3178,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-25T14:36:25.943707+00:00"
+  },
+  {
+    "id": "pxwrxlhl1w3yryk:⚽ NORMAL SİNYAL",
+    "match_id": "pxwrxlhl1w3yryk",
+    "home": "US Chaouia",
+    "away": "JS Azazga",
+    "competition": "Algerian Ligue Professionnelle 2",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 35,
+    "score": "0-0",
+    "activity": 77,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-25T14:36:25.943707+00:00"
   }
 ]
