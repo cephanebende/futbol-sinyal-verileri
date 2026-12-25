@@ -3073,5 +3073,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-25T08:30:03.856288+00:00"
+  },
+  {
+    "id": "l5ergphk0vxvr8k:⚽ NORMAL SİNYAL",
+    "match_id": "l5ergphk0vxvr8k",
+    "home": "Mohammedan Dhaka",
+    "away": "Chattogram City FC",
+    "competition": "Bangladesh Premier League",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 42,
+    "score": "0-0",
+    "activity": 71,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-25T09:13:16.647676+00:00"
   }
 ]
