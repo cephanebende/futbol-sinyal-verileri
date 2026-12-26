@@ -3403,5 +3403,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-26T11:50:05.517911+00:00"
+  },
+  {
+    "id": "vjxm8ghe1jner6o:⚽ NORMAL SİNYAL",
+    "match_id": "vjxm8ghe1jner6o",
+    "home": "Port FC",
+    "away": "Uthai Thani Forest",
+    "competition": "Thai League 1",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 20,
+    "score": "0-0",
+    "activity": 70,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-26T12:19:23.625858+00:00"
   }
 ]
