@@ -3613,5 +3613,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-26T14:16:19.865178+00:00"
+  },
+  {
+    "id": "dn1m1gh9n41lmoe:🔥 EXTRA SİNYAL",
+    "match_id": "dn1m1gh9n41lmoe",
+    "home": "North Ferriby United",
+    "away": "Grimsby Borough",
+    "competition": "English Northern League Division One",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 19,
+    "score": "0-0",
+    "activity": 85,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-26T14:16:19.865178+00:00"
   }
 ]
