@@ -3928,5 +3928,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-26T18:05:37.832506+00:00"
+  },
+  {
+    "id": "318q66h80pdyqo9:⚽ NORMAL SİNYAL",
+    "match_id": "318q66h80pdyqo9",
+    "home": "Derby Académie",
+    "away": "Onze Createurs",
+    "competition": "Mali Premiere Division",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 11,
+    "score": "0-0",
+    "activity": 81,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-26T18:41:35.893389+00:00"
   }
 ]
