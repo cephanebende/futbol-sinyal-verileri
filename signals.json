@@ -3673,5 +3673,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-26T15:15:26.136197+00:00"
+  },
+  {
+    "id": "vjxm8ghe108zr6o:🔥 EXTRA SİNYAL",
+    "match_id": "vjxm8ghe108zr6o",
+    "home": "Kettering Town",
+    "away": "Banbury United",
+    "competition": "English Southern League Central Division",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 15,
+    "score": "0-0",
+    "activity": 89,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-26T15:15:26.136197+00:00"
   }
 ]
