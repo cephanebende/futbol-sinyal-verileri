@@ -3493,5 +3493,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-26T13:09:11.127924+00:00"
+  },
+  {
+    "id": "dj2ryohl8x2xq1z:⚽ NORMAL SİNYAL",
+    "match_id": "dj2ryohl8x2xq1z",
+    "home": "Sopoti Librazhd",
+    "away": "Pogradeci",
+    "competition": "Albanian Division 1",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 37,
+    "score": "0-0",
+    "activity": 74,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-26T13:09:11.127924+00:00"
   }
 ]
