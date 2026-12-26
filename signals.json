@@ -3553,5 +3553,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-26T13:09:11.127924+00:00"
+  },
+  {
+    "id": "zp5rzghg8lpvq82:⚽ NORMAL SİNYAL",
+    "match_id": "zp5rzghg8lpvq82",
+    "home": "Qarabag Khankendi",
+    "away": "Al Shimali",
+    "competition": "Azerbaijan First Division",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 45,
+    "score": "0-0",
+    "activity": 70,
+    "data_count": 4,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-26T13:46:43.348869+00:00"
   }
 ]
