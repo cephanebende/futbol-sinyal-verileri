@@ -3748,5 +3748,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-26T15:15:26.136197+00:00"
+  },
+  {
+    "id": "n54qllhngp3kqvy:⚽ NORMAL SİNYAL",
+    "match_id": "n54qllhngp3kqvy",
+    "home": "Scunthorpe United",
+    "away": "Altrincham",
+    "competition": "English National League",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 15,
+    "score": "0-0",
+    "activity": 73,
+    "data_count": 4,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-26T15:15:26.136197+00:00"
   }
 ]
