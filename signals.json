@@ -3718,5 +3718,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-26T15:15:26.136197+00:00"
+  },
+  {
+    "id": "2y8m4zh5de16ql0:⚽ NORMAL SİNYAL",
+    "match_id": "2y8m4zh5de16ql0",
+    "home": "Spartans",
+    "away": "Edinburgh City",
+    "competition": "Scottish League Two",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 15,
+    "score": "0-0",
+    "activity": 75,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-26T15:15:26.136197+00:00"
   }
 ]
