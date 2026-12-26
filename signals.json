@@ -3583,5 +3583,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-26T13:46:43.348869+00:00"
+  },
+  {
+    "id": "1l4rjnhnzx0lm7v:⚽ NORMAL SİNYAL",
+    "match_id": "1l4rjnhnzx0lm7v",
+    "home": "Gokulam Kerala FC (w)",
+    "away": "Sethu FC Women",
+    "competition": "Indian Women's League",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 17,
+    "score": "0-0",
+    "activity": 84,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-26T13:46:43.348869+00:00"
   }
 ]
