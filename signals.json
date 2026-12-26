@@ -3853,5 +3853,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-26T15:43:50.485819+00:00"
+  },
+  {
+    "id": "6ypq3nhk6l87md7:⚽ NORMAL SİNYAL",
+    "match_id": "6ypq3nhk6l87md7",
+    "home": "Yacoub El Mansour",
+    "away": "Olympique de Safi",
+    "competition": "Morocco Botola 2",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 13,
+    "score": "0-0",
+    "activity": 77,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-26T17:13:26.354183+00:00"
   }
 ]
