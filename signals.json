@@ -3343,5 +3343,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-26T11:20:03.494563+00:00"
+  },
+  {
+    "id": "x7lm7phxodx1m2w:⚽ NORMAL SİNYAL",
+    "match_id": "x7lm7phxodx1m2w",
+    "home": "Roi Et PB United",
+    "away": "Padriew City",
+    "competition": "Thai League 3 Cup",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 20,
+    "score": "0-0",
+    "activity": 81,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-26T11:20:03.494563+00:00"
   }
 ]
