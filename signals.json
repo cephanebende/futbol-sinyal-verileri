@@ -3763,5 +3763,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-26T15:15:26.136197+00:00"
+  },
+  {
+    "id": "k82rekhgpw58rep:🔥 EXTRA SİNYAL",
+    "match_id": "k82rekhgpw58rep",
+    "home": "Chester FC",
+    "away": "AFC Telford United",
+    "competition": "ENG National League North",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 16,
+    "score": "0-0",
+    "activity": 89,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-26T15:15:26.136197+00:00"
   }
 ]
