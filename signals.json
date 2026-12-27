@@ -3958,5 +3958,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-27T05:58:47.085065+00:00"
+  },
+  {
+    "id": "6ypq3nhk59g0md7:⚽ NORMAL SİNYAL",
+    "match_id": "6ypq3nhk59g0md7",
+    "home": "Kashima Antlers",
+    "away": "Yokohama FC",
+    "competition": "Japanese Emperor's Cup",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 30,
+    "score": "0-0",
+    "activity": 74,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-27T06:37:49.654738+00:00"
   }
 ]
