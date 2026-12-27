@@ -4153,5 +4153,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-27T13:27:31.960433+00:00"
+  },
+  {
+    "id": "4jwq2ghgo0gpm0v:⚽ NORMAL SİNYAL",
+    "match_id": "4jwq2ghgo0gpm0v",
+    "home": "Al-Gharafa Sports Club",
+    "away": "Al-Ahli Sports Club(Qatar)",
+    "competition": "Qatari Stars Cup",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 27,
+    "score": "0-0",
+    "activity": 77,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-27T13:27:31.960433+00:00"
   }
 ]
