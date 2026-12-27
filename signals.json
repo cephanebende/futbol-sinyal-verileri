@@ -4243,5 +4243,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-27T14:34:29.086860+00:00"
+  },
+  {
+    "id": "dj2ryoh7jg0wq1z:⚽ NORMAL SİNYAL",
+    "match_id": "dj2ryoh7jg0wq1z",
+    "home": "SC Casablanca Women",
+    "away": "USS Berkane (W)",
+    "competition": "Division 1 Féminin",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 4,
+    "score": "0-0",
+    "activity": 85,
+    "data_count": 4,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-27T15:04:55.615917+00:00"
   }
 ]
