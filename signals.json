@@ -4108,5 +4108,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-27T12:39:13.293160+00:00"
+  },
+  {
+    "id": "4wyrn4h61nklq86:🔥 EXTRA SİNYAL",
+    "match_id": "4wyrn4h61nklq86",
+    "home": "Anderlecht",
+    "away": "Sint-Truidense",
+    "competition": "Belgian Pro League",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 8,
+    "score": "0-0",
+    "activity": 87,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-27T12:39:13.293160+00:00"
   }
 ]
