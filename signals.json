@@ -4423,5 +4423,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-27T20:14:20.663485+00:00"
+  },
+  {
+    "id": "l7oqdehj6kjwr51:⚽ NORMAL SİNYAL",
+    "match_id": "l7oqdehj6kjwr51",
+    "home": "Central FC",
+    "away": "La Horquetta Rangers FC",
+    "competition": "Trinidad and Tobago Pro League",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 13,
+    "score": "0-0",
+    "activity": 78,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-27T22:12:57.852196+00:00"
   }
 ]
