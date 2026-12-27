@@ -3973,5 +3973,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-27T06:37:49.654738+00:00"
+  },
+  {
+    "id": "6ypq3nhvx921md7:⚽ NORMAL SİNYAL",
+    "match_id": "6ypq3nhvx921md7",
+    "home": "Kowloon City U22",
+    "away": "Lee Man FC U22",
+    "competition": "HK U22L",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 1,
+    "score": "0-0",
+    "activity": 84,
+    "data_count": 4,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-27T07:35:13.327201+00:00"
   }
 ]
