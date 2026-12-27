@@ -3988,5 +3988,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-27T07:35:13.327201+00:00"
+  },
+  {
+    "id": "6ypq3nhkzlp5md7:🔥 EXTRA SİNYAL",
+    "match_id": "6ypq3nhkzlp5md7",
+    "home": "National Assembly FC (w)",
+    "away": "YASA (w)",
+    "competition": "Zam WL",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 6,
+    "score": "0-0",
+    "activity": 85,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-27T08:17:37.483756+00:00"
   }
 ]
