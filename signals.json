@@ -3943,5 +3943,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-26T18:41:35.893389+00:00"
+  },
+  {
+    "id": "x7lm7phj4619m2w:⚽ NORMAL SİNYAL",
+    "match_id": "x7lm7phj4619m2w",
+    "home": "Kitchee U22",
+    "away": "Southern District U22",
+    "competition": "HK U22L",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 26,
+    "score": "0-0",
+    "activity": 73,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-27T05:58:47.085065+00:00"
   }
 ]
