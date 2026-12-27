@@ -4198,5 +4198,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-27T13:27:31.960433+00:00"
+  },
+  {
+    "id": "1l4rjnh975y7m7v:🔥 EXTRA SİNYAL",
+    "match_id": "1l4rjnh975y7m7v",
+    "home": "Arezzo",
+    "away": "Vicenza",
+    "competition": "Italian Serie B",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 3,
+    "score": "0-0",
+    "activity": 92,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-27T14:04:38.358091+00:00"
   }
 ]
