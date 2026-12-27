@@ -4363,5 +4363,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-27T17:08:26.561514+00:00"
+  },
+  {
+    "id": "zp5rzgh37k04q82:⚽ NORMAL SİNYAL",
+    "match_id": "zp5rzgh37k04q82",
+    "home": "ASC Jaraaf",
+    "away": "Generation Foot",
+    "competition": "Senegal Premier League",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 33,
+    "score": "0-0",
+    "activity": 72,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-27T17:36:00.720960+00:00"
   }
 ]
