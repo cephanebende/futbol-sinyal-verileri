@@ -4123,5 +4123,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-27T12:39:13.293160+00:00"
+  },
+  {
+    "id": "dj2ryoh7vwe5q1z:⚽ NORMAL SİNYAL",
+    "match_id": "dj2ryoh7vwe5q1z",
+    "home": "Al-Ittifaq Dubai",
+    "away": "Ahli Al-Fujirah",
+    "competition": "United Arab Emirates Division 1 Group A",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 37,
+    "score": "0-0",
+    "activity": 73,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-27T13:27:31.960433+00:00"
   }
 ]
