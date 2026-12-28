@@ -4468,5 +4468,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-28T09:43:53.792047+00:00"
+  },
+  {
+    "id": "vjxm8ghkgg8or6o:⚽ NORMAL SİNYAL",
+    "match_id": "vjxm8ghkgg8or6o",
+    "home": "Warin Chamrap",
+    "away": "Romklao United",
+    "competition": "Thai FA Cup",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 18,
+    "score": "0-0",
+    "activity": 76,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-28T11:17:33.682307+00:00"
   }
 ]
