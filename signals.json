@@ -4678,5 +4678,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-28T15:20:19.799400+00:00"
+  },
+  {
+    "id": "dj2ryohlz607q1z:⚽ NORMAL SİNYAL",
+    "match_id": "dj2ryohlz607q1z",
+    "home": "Olympic El Qanal",
+    "away": "Petrojet",
+    "competition": "Egyptian Premier League",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 10,
+    "score": "0-0",
+    "activity": 71,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-28T18:10:25.996143+00:00"
   }
 ]
