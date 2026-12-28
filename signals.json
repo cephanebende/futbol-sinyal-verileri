@@ -4633,5 +4633,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-28T15:20:19.799400+00:00"
+  },
+  {
+    "id": "3glrw7hn27x2qdy:⚽ NORMAL SİNYAL",
+    "match_id": "3glrw7hn27x2qdy",
+    "home": "Bedford Town",
+    "away": "Kings Lynn",
+    "competition": "ENG National League North",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 20,
+    "score": "0-0",
+    "activity": 71,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-28T15:20:19.799400+00:00"
   }
 ]
