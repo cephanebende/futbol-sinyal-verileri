@@ -4528,5 +4528,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-28T12:44:49.075139+00:00"
+  },
+  {
+    "id": "y0or5jh9egknqwz:⚽ NORMAL SİNYAL",
+    "match_id": "y0or5jh9egknqwz",
+    "home": "East Bengal FC Women",
+    "away": "Kickstart Karnataka FC Women",
+    "competition": "Indian Women's League",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 18,
+    "score": "0-0",
+    "activity": 73,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-28T13:47:44.604471+00:00"
   }
 ]
