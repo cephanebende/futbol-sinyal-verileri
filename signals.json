@@ -4723,5 +4723,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-28T18:53:55.235229+00:00"
+  },
+  {
+    "id": "965mkyh83njlr1g:⚽ NORMAL SİNYAL",
+    "match_id": "965mkyh83njlr1g",
+    "home": "FC BejaiaWomen",
+    "away": "JF KhroubWomen",
+    "competition": "Algeria Women's League",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 15,
+    "score": "0-0",
+    "activity": 74,
+    "data_count": 4,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-29T09:49:15.432121+00:00"
   }
 ]
