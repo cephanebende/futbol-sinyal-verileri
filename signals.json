@@ -4858,5 +4858,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-29T18:04:01.639375+00:00"
+  },
+  {
+    "id": "n54qllhn6xjvqvy:⚽ NORMAL SİNYAL",
+    "match_id": "n54qllhn6xjvqvy",
+    "home": "Wrexham",
+    "away": "Blackburn Rovers",
+    "competition": "English Football League Championship",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 5,
+    "score": "0-0",
+    "activity": 70,
+    "data_count": 4,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-29T18:04:01.639375+00:00"
   }
 ]
