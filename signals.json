@@ -4798,5 +4798,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-29T13:45:50.119134+00:00"
+  },
+  {
+    "id": "6ypq3nhkzlj4md7:⚽ NORMAL SİNYAL",
+    "match_id": "6ypq3nhkzlj4md7",
+    "home": "Al-Nasr(OMA)",
+    "away": "Smail",
+    "competition": "Oman Professional League",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 32,
+    "score": "0-0",
+    "activity": 77,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-29T13:45:50.119134+00:00"
   }
 ]
