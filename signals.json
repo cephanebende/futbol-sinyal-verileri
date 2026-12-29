@@ -4843,5 +4843,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-29T16:00:02.056997+00:00"
+  },
+  {
+    "id": "dn1m1ghldx20moe:⚽ NORMAL SİNYAL",
+    "match_id": "dn1m1ghldx20moe",
+    "home": "Hapoel Kiryat Shmona",
+    "away": "Hapoel Jerusalem",
+    "competition": "Israel Premier League",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 34,
+    "score": "0-0",
+    "activity": 70,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-29T18:04:01.639375+00:00"
   }
 ]
