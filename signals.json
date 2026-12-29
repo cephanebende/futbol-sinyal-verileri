@@ -4978,5 +4978,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-29T20:18:58.894097+00:00"
+  },
+  {
+    "id": "k82rekhg4v3prep:🔥 EXTRA SİNYAL",
+    "match_id": "k82rekhg4v3prep",
+    "home": "Sheffield Wednesday",
+    "away": "Mansfield Town",
+    "competition": "English Football League One",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 33,
+    "score": "0-0",
+    "activity": 94,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-29T20:18:58.894097+00:00"
   }
 ]
