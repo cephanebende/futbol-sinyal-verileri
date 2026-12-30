@@ -5083,5 +5083,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-30T07:09:37.701617+00:00"
+  },
+  {
+    "id": "3glrw7h4joz2qdy:⚽ NORMAL SİNYAL",
+    "match_id": "3glrw7h4joz2qdy",
+    "home": "SHB Da Nang U19",
+    "away": "HVBD Nutifood U19",
+    "competition": "Vietnam U19 Championship",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 13,
+    "score": "0-0",
+    "activity": 71,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-30T08:12:41.203535+00:00"
   }
 ]
