@@ -5413,5 +5413,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-30T20:38:37.568603+00:00"
+  },
+  {
+    "id": "ednm9whwyz36ryo:🔥 EXTRA SİNYAL",
+    "match_id": "ednm9whwyz36ryo",
+    "home": "Lusitania FC",
+    "away": "Uniao Leiria",
+    "competition": "Liga Portugal 2",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 21,
+    "score": "0-0",
+    "activity": 88,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-30T20:38:37.568603+00:00"
   }
 ]
