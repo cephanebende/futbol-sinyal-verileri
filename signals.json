@@ -5323,5 +5323,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-30T16:28:52.960373+00:00"
+  },
+  {
+    "id": "23xmvkh61dnkqg8:🔥 EXTRA SİNYAL",
+    "match_id": "23xmvkh61dnkqg8",
+    "home": "SL Benfica B",
+    "away": "Sporting CP B",
+    "competition": "Liga Portugal 2",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 24,
+    "score": "0-0",
+    "activity": 86,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-30T18:24:06.655161+00:00"
   }
 ]
