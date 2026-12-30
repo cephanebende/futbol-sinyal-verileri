@@ -5098,5 +5098,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2026-12-30T08:12:41.203535+00:00"
+  },
+  {
+    "id": "y0or5jh9e1gvqwz:🔥 EXTRA SİNYAL",
+    "match_id": "y0or5jh9e1gvqwz",
+    "home": "Thanh Hoa U19",
+    "away": "Song Lam Nghe An U19",
+    "competition": "Vietnam U19 Championship",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 29,
+    "score": "0-0",
+    "activity": 91,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2026-12-30T10:24:38.969060+00:00"
   }
 ]
