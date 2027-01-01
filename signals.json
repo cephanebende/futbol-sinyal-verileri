@@ -5713,5 +5713,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2027-01-01T09:26:17.555126+00:00"
+  },
+  {
+    "id": "l7oqdehj4e3yr51:🔥 EXTRA SİNYAL",
+    "match_id": "l7oqdehj4e3yr51",
+    "home": "Royal Dagon FC",
+    "away": "Enjoy Brother FC",
+    "competition": "Myanmar League 1",
+    "signal_type": "🔥 EXTRA SİNYAL",
+    "minute": 26,
+    "score": "0-0",
+    "activity": 88,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2027-01-01T09:26:17.555126+00:00"
   }
 ]
