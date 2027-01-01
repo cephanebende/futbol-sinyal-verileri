@@ -5683,5 +5683,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2027-01-01T09:26:17.555126+00:00"
+  },
+  {
+    "id": "y0or5jh9e1vkqwz:⚽ NORMAL SİNYAL",
+    "match_id": "y0or5jh9e1vkqwz",
+    "home": "US Chaouia U20",
+    "away": "MO Constantine U20",
+    "competition": "ALG U20",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 8,
+    "score": "0-0",
+    "activity": 71,
+    "data_count": 4,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2027-01-01T09:26:17.555126+00:00"
   }
 ]
