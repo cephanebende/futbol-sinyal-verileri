@@ -5653,5 +5653,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2027-01-01T04:55:13.393000+00:00"
+  },
+  {
+    "id": "3glrw7h4jox9qdy:⚽ NORMAL SİNYAL",
+    "match_id": "3glrw7h4jox9qdy",
+    "home": "Olympique Akbou U20",
+    "away": "NA Hussein Dey U20",
+    "competition": "ALG U20",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 14,
+    "score": "0-0",
+    "activity": 77,
+    "data_count": 4,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2027-01-01T09:26:17.555126+00:00"
   }
 ]
