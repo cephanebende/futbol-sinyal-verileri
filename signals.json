@@ -6043,5 +6043,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2027-01-02T13:32:07.965197+00:00"
+  },
+  {
+    "id": "8yomo4hyewg4q0j:⚽ NORMAL SİNYAL",
+    "match_id": "8yomo4hyewg4q0j",
+    "home": "Dabba Al-Fujairah",
+    "away": "City Club",
+    "competition": "United Arab Emirates Division 1 Group A",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 41,
+    "score": "0-0",
+    "activity": 79,
+    "data_count": 5,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2027-01-02T13:32:07.965197+00:00"
   }
 ]
