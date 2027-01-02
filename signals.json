@@ -5968,5 +5968,20 @@
     "result": "BEKLENIYOR",
     "goal_minute": null,
     "created_at": "2027-01-02T11:12:47.054119+00:00"
+  },
+  {
+    "id": "dj2ryohlz45dq1z:⚽ NORMAL SİNYAL",
+    "match_id": "dj2ryohlz45dq1z",
+    "home": "Doxa Katokopias",
+    "away": "PAEEK",
+    "competition": "Cypriot 2nd Division",
+    "signal_type": "⚽ NORMAL SİNYAL",
+    "minute": 15,
+    "score": "0-0",
+    "activity": 80,
+    "data_count": 4,
+    "result": "BEKLENIYOR",
+    "goal_minute": null,
+    "created_at": "2027-01-02T12:49:39.442944+00:00"
   }
 ]
